@@ -1,7 +1,6 @@
 # Modular Userbot for Whatsapp
 
 ### Pages :
-- [Deploy with Heroku](https://github.com/TheWhatsBot/WhatsBot/wiki/Deploy-with-Heroku)
-- [Deploy in VPS or Locally](https://github.com/TheWhatsBot/WhatsBot/wiki/Deploy-in-VPS)
-- [Development](https://github.com/TheWhatsBot/WhatsBot/wiki/Development)
-- [Command's Wiki](https://github.com/TheWhatsBot/WhatsBot/wiki/Commands "Command's Wiki")
+- [Deploy with Heroku](https://github.com/RebexWhatsappBot/rebexwhatsappbot/wiki/Deploy-with-Heroku)
+- [Development](https://github.com/RebexWhatsappBot/rebexwhatsappbot/wiki/Devalopment)
+- [Command's Wiki](https://github.com/RebexWhatsappBot/rebexwhatsappbot/wiki/Commands "Command's Wiki")
